@@ -37,7 +37,36 @@
       padding: 16px;
       border-right: 1px solid #3c3c3c;
     }
+.project {
+  border-left: 2px solid #3c3c3c;
+  padding-left: 16px;
+  margin: 25px 0;
+}
 
+.project:hover {
+  border-left-color: #569cd6;
+}
+
+.project h3 {
+  color: #ce9178;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.project p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.status {
+  color: #6a9955;
+  font-size: 12px;
+}
+
+.comment {
+  color: #858585;
+  font-size: 13px;
+}
     .project-title {
       color: #569cd6;
       margin-bottom: 12px;
@@ -106,6 +135,14 @@
       50% { border-color: transparent; }
       100% { border-color: #dcdcaa; }
     }
+    .copyright {
+  color: #858585;
+  font-size: 11px;
+  border-top: 1px solid #333;
+  padding: 20px 0;
+  margin-top: 50px;
+  line-height: 1.6;
+}
 
     .section {
       background-color: #252526;
@@ -168,14 +205,14 @@
 
   <!-- sidebar -->
   <div class="sidebar">
-    <div class="project-title">tilds-taste-buds/</div>
+    <div class="project-title">e-portfolio/</div>
     <div class="tree">
       <div class="folder">src/</div>
       <div class="file" data-target="music">music.js</div>
       <div class="file" data-target="writing">writing.js</div>
-      <div class="file" data-target="recipes">recipes.js</div>
-      <div class="file" data-target="socials">socials.js</div>
-
+<div class="file" data-target="engineering">
+  engineering.md
+</div>
       <div class="folder">assets/</div>
       <div class="file" data-target="logo">logo176.png</div>
     </div>
@@ -218,16 +255,42 @@
        target="_blank" rel="noopener noreferrer">
       &gt; read more on substack ↗
     </a>
+    <div class="file" data-target="engineering">
+  engineering.md
+<div class="section" id="engineering">
+
+  <h2>// engineering</h2>
+
+  <p class="comment">
+    /* things I make, model and investigate */
+  </p>
+
+  <div class="project">
+    <h3>01. BioLab Conyers</h3>
+
+    <p>
+      An investigation into process safety failures,
+      chemical hazards and lessons for industry.
+    </p>
+
+    <p class="status">status: in progress</p>
+  </div>
+
+  <div class="project">
+    <h3>02. MATLAB modelling project</h3>
+
+    <p>
+      Exploring engineering systems through
+      mathematical and computational modelling.
+    </p>
+
+    <p class="status">status: in development</p>
+  </div>
+
+</div>
 
   </div>
 </div>
-
-    <div class="section" id="socials">
-      <h2>// socials</h2>
-      <div class="link-list">
-        <a href="https://instagram.com/matilda_phipps">"instagram"</a>
-      </div>
-    </div>
 
     <div class="terminal">
       <div class="terminal-line"><span class="prompt">tild@taste-buds</span>:~$ ls src</div>
@@ -251,6 +314,11 @@
       });
     });
   </script>
-
+<footer class="copyright">
+  <p>// &copy; 2026 Matilda Phipps.</p>
+  <p>All original content. All rights reserved.</p>
+  <p>Please request permission before reproducing
+     or distributing my work.</p>
+</footer>
 </body>
 </html>
